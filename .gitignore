@@ -1,0 +1,21 @@
+# 构建产物与大二进制（不进仓库）
+dist/
+engines-build/
+engines/
+models/
+*.exe
+*.zip
+*.syso
+*.onnx
+*.whl
+*.pyc
+__pycache__/
+*.bak
+*.log
+installer/stage/
+
+# 本地资源二进制（见 assets/README.md）
+assets/*.png
+assets/*.ico
+assets/*.jpg
+assets/*.jpeg

@@ -1,0 +1,1 @@
+{"$schema":"node_modules/wrangler/config-schema.json","compatibility_date":"2026-09-24","main":"src/index.js","name":"dounai-toolkit-update","workers_dev":true}
